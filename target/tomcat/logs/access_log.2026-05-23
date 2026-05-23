@@ -13,3 +13,10 @@
 0:0:0:0:0:0:0:1 - - [23/May/2026:20:24:15 -0300] "POST /livros HTTP/1.1" 302 - http-bio-8080-exec-3 53
 0:0:0:0:0:0:0:1 - - [23/May/2026:20:24:15 -0300] "GET /livros HTTP/1.1" 200 669 http-bio-8080-exec-3 3
 0:0:0:0:0:0:0:1 - - [23/May/2026:20:24:15 -0300] "GET /resources/css/style.css HTTP/1.1" 304 - http-bio-8080-exec-3 21
+0:0:0:0:0:0:0:1 - - [23/May/2026:20:32:27 -0300] "GET /livros HTTP/1.1" 200 669 http-bio-8080-exec-1 72
+0:0:0:0:0:0:0:1 - - [23/May/2026:20:32:27 -0300] "GET /resources/css/style.css HTTP/1.1" 304 - http-bio-8080-exec-3 4
+0:0:0:0:0:0:0:1 - - [23/May/2026:20:32:29 -0300] "GET /cadastro.jsp HTTP/1.1" 200 1575 http-bio-8080-exec-4 497
+0:0:0:0:0:0:0:1 - - [23/May/2026:20:32:35 -0300] "POST /livros HTTP/1.1" 302 - http-bio-8080-exec-5 2
+0:0:0:0:0:0:0:1 - - [23/May/2026:20:32:35 -0300] "GET /livros?status=sucesso HTTP/1.1" 200 2123 http-bio-8080-exec-6 25
+0:0:0:0:0:0:0:1 - - [23/May/2026:20:32:41 -0300] "POST /livros HTTP/1.1" 302 - http-bio-8080-exec-7 2
+0:0:0:0:0:0:0:1 - - [23/May/2026:20:32:41 -0300] "GET /livros?status=excluido HTTP/1.1" 200 757 http-bio-8080-exec-8 3
